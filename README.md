@@ -27,7 +27,7 @@ pip install opencv-python mediapipe numpy
 ## Installation
 
 ```bash
-git clone <repo>
+git clone https://github.com/Yusufibin/memory_palace
 cd file-system-memory-palace
 
 # Télécharger le modèle MediaPipe
