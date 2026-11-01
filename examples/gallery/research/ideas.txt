@@ -1,0 +1,3 @@
+Spatial navigation
+Gesture recognition
+A calmer way to browse local files
